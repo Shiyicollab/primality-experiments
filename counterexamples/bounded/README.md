@@ -112,7 +112,7 @@ and file writing; independent verification is measured separately.
 The Git repository contains source code and documentation; **all recorded
 results**, including the summaries described above, are supplied separately in
 **bounded-results-20261203.zip** on the
-[v1.0.0 release](https://github.com/Shiyicollab/primality-experiments/releases/tag/v1.0.1).
+[v1.0.1 release](https://github.com/Shiyicollab/primality-experiments/releases/tag/v1.0.1).
 `DATA_ARCHIVE.json` gives its size and SHA-256. `LARGE_DATA_FILES.json` additionally
 identifies the three largest JSONL files. The archive contains the full
 `results/main/` tree and `DATA_MANIFEST.json` with per-file hashes. Download it to
