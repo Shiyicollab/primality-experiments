@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "construction": {
+    "saved_examples": 4,
+    "smoke_candidate_count": 4,
+    "smoke_independent_enumeration_trials": 2131,
+    "small_algorithm_inputs": 549
+  },
+  "bounded": {
+    "source_files_preserved": 8,
+    "cases": [
+      {
+        "case": "rectangle",
+        "status": "PASS",
+        "all_hybrid_certificates": 56,
+        "unsieved_and_trial_division": {
+          "admissible": 10533,
+          "terminal_zero": 872,
+          "status": "PASS"
+        }
+      },
+      {
+        "case": "all_k",
+        "status": "PASS",
+        "all_hybrid_certificates": 44,
+        "unsieved_and_trial_division": {
+          "admissible": 23433,
+          "terminal_zero": 1774,
+          "status": "PASS"
+        }
+      },
+      {
+        "case": "number_bound",
+        "status": "PASS",
+        "all_hybrid_certificates": 58,
+        "unsieved_and_trial_division": {
+          "admissible": 8737,
+          "terminal_zero": 860,
+          "status": "PASS"
+        }
+      }
+    ]
+  },
+  "validation_scope": "Existing results retained; small smoke experiments and saved counterexample evidence checked. Full original searches not rerun."
+}

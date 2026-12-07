@@ -1,0 +1,20 @@
+{
+  "archive": "bounded-results-20261203.zip",
+  "files": [
+    {
+      "path": "results/main/all_k/scan/hybrid_decisions.jsonl",
+      "bytes": 99659315,
+      "sha256": "660e143c483cf45dcfc6bbb182be1593571325a51c150bad7f8b5b935f6f9ca5"
+    },
+    {
+      "path": "results/main/number_bound/scan/hybrid_decisions.jsonl",
+      "bytes": 753642062,
+      "sha256": "8610312095d715e27b60f009186eadc1179258e90b97a93da57ad4c19196a982"
+    },
+    {
+      "path": "results/main/number_bound/scan/needs_hybrid.jsonl",
+      "bytes": 129359235,
+      "sha256": "be8cf741e86d2b261f8faeca1390431805fd4cc514af593715ad32fca3302cf4"
+    }
+  ]
+}

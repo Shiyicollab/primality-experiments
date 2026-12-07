@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+**/runs/
+.venv/
+*.aux
+*.log
+*.out
+*.synctex.gz
+counterexamples/bounded/results/*/hybrid_decisions.jsonl
+counterexamples/bounded/results/*/needs_hybrid.jsonl
+
+benchmarks/data/
+benchmarks/tables/
+benchmarks/report/
+**/results/
+*.zip
