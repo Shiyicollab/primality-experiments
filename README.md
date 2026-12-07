@@ -38,8 +38,9 @@ python -m zipfile -e bounded-results-20261203.zip counterexamples/bounded
 ```
 
 The archives intentionally use the two extraction destinations shown above.
-Each archive includes a checksum manifest. Fresh counterexample searches do not
-require archived data. Then check the downloaded source and saved results:
+Archive SHA-256 checksums are listed in the release description. The construction
+and bounded-search archives also include per-file manifests. Fresh counterexample
+searches do not require archived data. Then check the downloaded source and saved results:
 
 ```sh
 python verify_archive.py
@@ -100,7 +101,8 @@ summary records and every saved large decision.
 ## Files and versions
 
 `SHA256SUMS.txt` covers the distributed code and documentation.
-Each data attachment has its own per-file manifest. After extraction, the `report/` subdirectory
+The benchmark archive includes recorded validation results; the two counterexample
+archives include per-file manifests. After extraction, the `report/` subdirectory
 under `benchmarks` includes readable PDF reports, editable LaTeX, and vector
 figures; TeX is needed only to rebuild those PDFs, not to run the algorithms.
 The manuscript itself is distributed separately from this code repository.
