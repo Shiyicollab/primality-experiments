@@ -95,7 +95,7 @@ recorded machine; it is not a portable performance guarantee.
 
 The Git repository contains the source code and documentation; the recorded
 results are supplied as **construction-results-20261203.zip** on the
-[v1.0.0 release](https://github.com/Shiyicollab/primality-experiments/releases/tag/v1.0.0).
+[v1.0.0 release](https://github.com/Shiyicollab/primality-experiments/releases/tag/v1.0.1).
 `DATA_ARCHIVE.json` gives its size and SHA-256, and the archive contains a
 per-file `DATA_MANIFEST.json`. Download the archive to the repository root and,
 **from the repository root**, run:

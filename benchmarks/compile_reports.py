@@ -1,4 +1,4 @@
-"""Compile all figure PDFs and both reports with installed TeX tools."""
+"""Compile all figure PDFs and the English report with installed TeX tools."""
 from pathlib import Path
 import subprocess
 
@@ -21,7 +21,6 @@ def main():
                  'prime_pairs','large_small_p','large_middle','large_large_p','large_all']:
         latex('pdflatex',name)
     for _ in range(2):
-        latex('xelatex','experiment_report_zh')
         latex('pdflatex','experimental_section_standalone')
 
 

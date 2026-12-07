@@ -1,7 +1,5 @@
 # Primality experiments for R < B(F)
 
-[中文说明](README_zh.md)
-
 The source in this directory and the matching release data attachment provide
 a self-contained implementation and archive of the three efficiency experiments
 for `N = 2^s p^n R - 1`, `F = 2^s p^n`,
@@ -15,13 +13,13 @@ software, and the finite measurements do not establish asymptotic complexity.
 
 The Git repository contains code and instructions. The exact input/result data,
 tables, and reports are distributed in the **`benchmark-results-20261201.zip`**
-attachment on [release v1.0.0](https://github.com/Shiyicollab/primality-experiments/releases/tag/v1.0.0).
-[Download the benchmark attachment](https://github.com/Shiyicollab/primality-experiments/releases/download/v1.0.0/benchmark-results-20261201.zip)
+attachment on [release v1.0.1](https://github.com/Shiyicollab/primality-experiments/releases/tag/v1.0.1).
+[Download the benchmark attachment](https://github.com/Shiyicollab/primality-experiments/releases/download/v1.0.1/benchmark-results-20261201.zip)
 and save it in the repository root (the directory containing `benchmarks/`).
-The attachment is about 23.8 MB and its SHA-256 is:
+The attachment is about 23.2 MB and its SHA-256 is:
 
 ```text
-f84a7bf1f3c4af42fd031bd90d5b3f4016b7124ac6fee184fd6f895694bf2f81
+50120d1e3b27aa6739d8eb3ab44c2991a082773b21b23ae09931320283a79eed
 ```
 
 Extract **from the repository root**, not from inside `benchmarks/`:
@@ -51,8 +49,8 @@ python -B smoke_test.py
 The measured environment was Python 3.12.14, gmpy2 2.3.2 / GMP 6.3.0,
 Windows 11, Intel Core i7-14700. The Python scripts use portable paths and do not
 depend on the author's workstation. Only gmpy2 is required for computation;
-the PDF build additionally needs `pdflatex`, `xelatex`, and TeX packages
-including `ctex`, `pgfplots`, and `placeins`. No binary dependencies are bundled.
+the PDF build additionally needs `pdflatex` and TeX packages
+including `pgfplots` and `placeins`. No binary dependencies are bundled.
 
 ## What the three corpora contain
 
@@ -121,7 +119,7 @@ python -B compile_reports.py
 ```
 
 The first command writes CSV/JSON summaries in `tables/`; the next two write
-LaTeX in `report/`; the final command compiles vector figures and both reports.
+LaTeX in `report/`; the final command compiles vector figures and the English report.
 The supplied PDFs can be read without installing TeX. The report generator
 contains narrative describing the archived machine, dates, and repeatability
 study. It is intended to reconstruct this archive; after timing on a different
@@ -217,8 +215,8 @@ is recorded as `COMPOSITE_ERH` rather than hiding its conditional status.
   exhaustive records and summaries.
 * `tables/large_timing_compact.csv`: readable thirty-row timing table;
   `large_inputs.csv` also contains complete large integers.
-* `report/experiment_report_zh.pdf`: detailed Chinese report;
-  `experimental_section_standalone.pdf`: English experiment section.
+* `report/experimental_section_standalone.pdf`: the experiment report;
+  `experimental_section.tex`: the editable article section.
 
 Read long integer CSV columns as strings, not spreadsheet floating-point
 numbers. JSONL is the authoritative exact data. `R_over_F` is a display

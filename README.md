@@ -1,7 +1,5 @@
 # Reproducible primality experiments
 
-[中文使用导航](README_zh.md)
-
 Source code, exact inputs, recorded results, and reproduction instructions for
 counterexample searches and primality tests for `N = 2^s p^n R - 1`.
 The counterexample searches concern the original terminal-congruence criterion
@@ -28,7 +26,7 @@ only the Python standard library. The bounded search additionally needs
 PowerShell 7.4+ (`pwsh`) with .NET 8+; the benchmark computation needs `gmpy2==2.3.2`.
 
 Source code and documentation are in Git. Download all three result archives from
-[release v1.0.0](https://github.com/Shiyicollab/primality-experiments/releases/tag/v1.0.0)
+[release v1.0.1](https://github.com/Shiyicollab/primality-experiments/releases/tag/v1.0.1)
 into the repository root. Before checking saved results, extract them as follows:
 
 ```sh
@@ -103,7 +101,7 @@ summary records and every saved large decision.
 `SHA256SUMS.txt` covers the distributed code and documentation.
 The benchmark archive includes recorded validation results; the two counterexample
 archives include per-file manifests. After extraction, the `report/` subdirectory
-under `benchmarks` includes readable PDF reports, editable LaTeX, and vector
+under `benchmarks` includes the English PDF report, editable LaTeX, and vector
 figures; TeX is needed only to rebuild those PDFs, not to run the algorithms.
 The manuscript itself is distributed separately from this code repository.
 

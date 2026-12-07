@@ -12,7 +12,7 @@ def main():
     verification=json.loads((ROOT/'data'/'verification.json').read_text())
     assert verification['status']=='PASS'
     assert verification['counts']['inputs_rechecked']==30239
-    for name in ('experiment_report_zh','experimental_section_standalone','large_all'):
+    for name in ('experimental_section_standalone','large_all'):
         assert (ROOT/'report'/(name+'.pdf')).is_file()
     for name,item in verification['files'].items():
         assert hashlib.sha256((ROOT/'data'/name).read_bytes()).hexdigest()==item['sha256']

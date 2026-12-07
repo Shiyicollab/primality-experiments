@@ -18,7 +18,7 @@ def main():
     target.mkdir(parents=True)
     for path in ROOT.glob('*.py'):
         shutil.copy2(path, target / path.name)
-    for name in ('requirements.txt', 'README.md', 'README_zh.md'):
+    for name in ('requirements.txt', 'README.md'):
         shutil.copy2(ROOT / name, target / name)
     data = target / 'data'
     data.mkdir()
